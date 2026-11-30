@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-29T01:57:14.202646+00:00",
+  "generated_at_utc": "2026-11-30T02:08:10.795751+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 10,
-  "succeeded": 10,
+  "matched_live_basevol_gt1": 9,
+  "succeeded": 9,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -27,7 +27,8 @@
     "لزما",
     "لپیام",
     "لکما",
-    "ومشان"
+    "ومشان",
+    "وملت"
   ],
   "failures": [],
   "results": [
@@ -129,17 +130,6 @@
       "latest_date": "20261118",
       "events": 0,
       "saved_at_utc": "2026-11-20T06:39:58.169113+00:00"
-    },
-    {
-      "success": true,
-      "ordinal": 33,
-      "symbol": "وملت",
-      "insCode": "10055255678920880",
-      "baseVol": 321500.0,
-      "rows": 2024,
-      "latest_date": "20261118",
-      "events": 3,
-      "saved_at_utc": "2026-11-20T06:41:56.464895+00:00"
     }
   ]
 }
