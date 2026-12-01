@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-30T02:08:10.795751+00:00",
+  "generated_at_utc": "2026-12-01T02:56:07.340713+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 9,
-  "succeeded": 9,
+  "matched_live_basevol_gt1": 7,
+  "succeeded": 7,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -11,14 +11,15 @@
     "بکهنوج",
     "بشام",
     "پلوله",
+    "ثنام",
     "جوین",
     "حیات",
-    "خعمرا",
     "خکاوه",
     "خودکفا",
     "شارپیلن",
     "فاهواز",
     "فجوش",
+    "فسا",
     "قجام",
     "قیسنو",
     "کصدف",
@@ -27,6 +28,7 @@
     "لزما",
     "لپیام",
     "لکما",
+    "مرقام",
     "ومشان",
     "وملت"
   ],
@@ -45,17 +47,6 @@
     },
     {
       "success": true,
-      "ordinal": 8,
-      "symbol": "ثنام",
-      "insCode": "831325835570803",
-      "baseVol": 6235916.0,
-      "rows": 3304,
-      "latest_date": "20261118",
-      "events": 12,
-      "saved_at_utc": "2026-11-20T06:43:14.814816+00:00"
-    },
-    {
-      "success": true,
       "ordinal": 11,
       "symbol": "خصدرا",
       "insCode": "2318736941376687",
@@ -64,6 +55,17 @@
       "latest_date": "20261118",
       "events": 3,
       "saved_at_utc": "2026-11-20T06:35:14.475900+00:00"
+    },
+    {
+      "success": true,
+      "ordinal": 12,
+      "symbol": "خعمرا",
+      "insCode": "6433335428452486",
+      "baseVol": 1169584.0,
+      "rows": 2189,
+      "latest_date": "20261130",
+      "events": 10,
+      "saved_at_utc": "2026-12-01T02:55:48.128482+00:00"
     },
     {
       "success": true,
@@ -100,17 +102,6 @@
     },
     {
       "success": true,
-      "ordinal": 21,
-      "symbol": "فسا",
-      "insCode": "318005355896147",
-      "baseVol": 1086375.0,
-      "rows": 3583,
-      "latest_date": "20261118",
-      "events": 15,
-      "saved_at_utc": "2026-11-20T06:38:11.038903+00:00"
-    },
-    {
-      "success": true,
       "ordinal": 27,
       "symbol": "گشان",
       "insCode": "70391097626818082",
@@ -119,17 +110,6 @@
       "latest_date": "20261118",
       "events": 8,
       "saved_at_utc": "2026-11-20T06:47:03.642078+00:00"
-    },
-    {
-      "success": true,
-      "ordinal": 31,
-      "symbol": "مرقام",
-      "insCode": "25020657188512139",
-      "baseVol": 751340.0,
-      "rows": 893,
-      "latest_date": "20261118",
-      "events": 0,
-      "saved_at_utc": "2026-11-20T06:39:58.169113+00:00"
     }
   ]
 }
