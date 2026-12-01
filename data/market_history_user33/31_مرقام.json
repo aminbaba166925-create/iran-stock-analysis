@@ -1,11 +1,7 @@
 {
-  "success": true,
+  "success": false,
+  "status": "not_found_or_basevol_mismatch",
   "ordinal": 31,
   "symbol": "مرقام",
-  "insCode": "25020657188512139",
-  "baseVol": 751340.0,
-  "rows": 893,
-  "latest_date": "20261118",
-  "events": 0,
-  "saved_at_utc": "2026-11-20T06:39:58.169113+00:00"
+  "checked_at_utc": "2026-12-01T02:56:04.246375+00:00"
 }
