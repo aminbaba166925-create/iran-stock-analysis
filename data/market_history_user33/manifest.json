@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T02:56:07.340713+00:00",
+  "generated_at_utc": "2026-12-02T03:04:37.455119+00:00",
   "requested": 33,
   "matched_live_basevol_gt1": 7,
   "succeeded": 7,
@@ -11,9 +11,9 @@
     "بکهنوج",
     "بشام",
     "پلوله",
-    "ثنام",
     "جوین",
     "حیات",
+    "خعمرا",
     "خکاوه",
     "خودکفا",
     "شارپیلن",
@@ -47,6 +47,17 @@
     },
     {
       "success": true,
+      "ordinal": 8,
+      "symbol": "ثنام",
+      "insCode": "831325835570803",
+      "baseVol": 6147452.0,
+      "rows": 3313,
+      "latest_date": "20261201",
+      "events": 12,
+      "saved_at_utc": "2026-12-02T03:03:55.328642+00:00"
+    },
+    {
+      "success": true,
       "ordinal": 11,
       "symbol": "خصدرا",
       "insCode": "2318736941376687",
@@ -55,17 +66,6 @@
       "latest_date": "20261118",
       "events": 3,
       "saved_at_utc": "2026-11-20T06:35:14.475900+00:00"
-    },
-    {
-      "success": true,
-      "ordinal": 12,
-      "symbol": "خعمرا",
-      "insCode": "6433335428452486",
-      "baseVol": 1169584.0,
-      "rows": 2189,
-      "latest_date": "20261130",
-      "events": 10,
-      "saved_at_utc": "2026-12-01T02:55:48.128482+00:00"
     },
     {
       "success": true,
