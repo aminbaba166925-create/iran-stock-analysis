@@ -1,11 +1,7 @@
 {
-  "success": true,
+  "success": false,
+  "status": "not_found_or_basevol_mismatch",
   "ordinal": 12,
   "symbol": "خعمرا",
-  "insCode": "6433335428452486",
-  "baseVol": 1416964.0,
-  "rows": 2191,
-  "latest_date": "20261202",
-  "events": 10,
-  "saved_at_utc": "2026-12-04T01:32:23.399323+00:00"
+  "checked_at_utc": "2026-12-05T08:29:40.985910+00:00"
 }
