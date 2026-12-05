@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T01:14:21.018347+00:00",
+  "generated_at_utc": "2026-12-05T08:00:11.442414+00:00",
   "filter": "baseVol > 1",
   "expected_count_user_reported": 33,
   "observed_live_count": 2,
@@ -23,16 +23,16 @@
     }
   ],
   "base_volume_histogram": {
-    "1": 1075,
+    "1": 995,
     "16393788": 1,
     "11600000": 1
   },
   "skipped": {
-    "suffix3": 574,
-    "out_of_scope": 2157,
+    "suffix3": 219,
+    "out_of_scope": 2282,
     "missing_code": 0,
     "missing_basevol": 0,
-    "wrong_basevol": 1075,
+    "wrong_basevol": 995,
     "user_excluded_symbol": 3
   }
 }
