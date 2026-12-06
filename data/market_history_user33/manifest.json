@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-05T08:29:59.921847+00:00",
+  "generated_at_utc": "2026-12-06T08:16:56.884779+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 4,
-  "succeeded": 4,
+  "matched_live_basevol_gt1": 5,
+  "succeeded": 5,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -15,7 +15,6 @@
     "جوین",
     "حیات",
     "خصدرا",
-    "خعمرا",
     "خکاوه",
     "خودکفا",
     "شارپیلن",
@@ -47,6 +46,17 @@
       "latest_date": "20261118",
       "events": 12,
       "saved_at_utc": "2026-11-20T06:34:18.717486+00:00"
+    },
+    {
+      "success": true,
+      "ordinal": 12,
+      "symbol": "خعمرا",
+      "insCode": "6433335428452486",
+      "baseVol": 1416964.0,
+      "rows": 2192,
+      "latest_date": "20261205",
+      "events": 10,
+      "saved_at_utc": "2026-12-06T08:16:31.410266+00:00"
     },
     {
       "success": true,
