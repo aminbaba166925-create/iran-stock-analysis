@@ -1,7 +1,11 @@
 {
-  "success": false,
-  "status": "not_found_or_basevol_mismatch",
+  "success": true,
   "ordinal": 32,
   "symbol": "ومشان",
-  "checked_at_utc": "2026-12-06T08:16:54.181879+00:00"
+  "insCode": "35369183060321179",
+  "baseVol": 989852.0,
+  "rows": 3276,
+  "latest_date": "20261206",
+  "events": 13,
+  "saved_at_utc": "2026-12-07T09:01:48.939666+00:00"
 }
