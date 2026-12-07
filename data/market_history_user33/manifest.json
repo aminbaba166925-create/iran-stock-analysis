@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-06T08:16:56.884779+00:00",
+  "generated_at_utc": "2026-12-07T09:01:51.901354+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 5,
-  "succeeded": 5,
+  "matched_live_basevol_gt1": 6,
+  "succeeded": 6,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -31,7 +31,6 @@
     "لپیام",
     "لکما",
     "مرقام",
-    "ومشان",
     "وملت"
   ],
   "failures": [],
@@ -90,6 +89,17 @@
       "latest_date": "20261118",
       "events": 8,
       "saved_at_utc": "2026-11-20T06:47:03.642078+00:00"
+    },
+    {
+      "success": true,
+      "ordinal": 32,
+      "symbol": "ومشان",
+      "insCode": "35369183060321179",
+      "baseVol": 989852.0,
+      "rows": 3276,
+      "latest_date": "20261206",
+      "events": 13,
+      "saved_at_utc": "2026-12-07T09:01:48.939666+00:00"
     }
   ]
 }
