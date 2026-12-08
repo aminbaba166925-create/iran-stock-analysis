@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-07T09:01:51.901354+00:00",
+  "generated_at_utc": "2026-12-08T11:21:46.947923+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 6,
-  "succeeded": 6,
+  "matched_live_basevol_gt1": 7,
+  "succeeded": 7,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -20,7 +20,6 @@
     "شارپیلن",
     "شصفها",
     "فاهواز",
-    "فجوش",
     "فسا",
     "قجام",
     "قیسنو",
@@ -78,6 +77,17 @@
       "latest_date": "20261118",
       "events": 5,
       "saved_at_utc": "2026-11-20T06:45:01.576995+00:00"
+    },
+    {
+      "success": true,
+      "ordinal": 20,
+      "symbol": "فجوش",
+      "insCode": "64485827086284311",
+      "baseVol": 3083828.0,
+      "rows": 3199,
+      "latest_date": "20261207",
+      "events": 2,
+      "saved_at_utc": "2026-12-08T11:21:32.243438+00:00"
     },
     {
       "success": true,
