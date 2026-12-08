@@ -1,7 +1,11 @@
 {
-  "success": false,
-  "status": "not_found_or_basevol_mismatch",
+  "success": true,
   "ordinal": 20,
   "symbol": "فجوش",
-  "checked_at_utc": "2026-12-07T09:00:14.463860+00:00"
+  "insCode": "64485827086284311",
+  "baseVol": 3083828.0,
+  "rows": 3199,
+  "latest_date": "20261207",
+  "events": 2,
+  "saved_at_utc": "2026-12-08T11:21:32.243438+00:00"
 }
