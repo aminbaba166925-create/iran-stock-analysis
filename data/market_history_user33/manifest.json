@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-09T12:02:00.353680+00:00",
+  "generated_at_utc": "2026-12-10T14:54:32.618532+00:00",
   "requested": 33,
-  "matched_live_basevol_gt1": 7,
-  "succeeded": 7,
+  "matched_live_basevol_gt1": 9,
+  "succeeded": 9,
   "failed": 0,
   "missing_or_basevol_mismatch": [
     "بایکا",
@@ -11,14 +11,12 @@
     "بکهنوج",
     "بشام",
     "پلوله",
-    "ثنام",
     "جوین",
     "حیات",
     "خصدرا",
     "خکاوه",
     "خودکفا",
     "شارپیلن",
-    "شصفها",
     "فاهواز",
     "فسا",
     "قجام",
@@ -47,6 +45,17 @@
     },
     {
       "success": true,
+      "ordinal": 8,
+      "symbol": "ثنام",
+      "insCode": "831325835570803",
+      "baseVol": 3317997.0,
+      "rows": 3319,
+      "latest_date": "20261209",
+      "events": 12,
+      "saved_at_utc": "2026-12-10T14:53:31.042282+00:00"
+    },
+    {
+      "success": true,
       "ordinal": 12,
       "symbol": "خعمرا",
       "insCode": "6433335428452486",
@@ -66,6 +75,17 @@
       "latest_date": "20261118",
       "events": 15,
       "saved_at_utc": "2026-11-20T06:35:55.579197+00:00"
+    },
+    {
+      "success": true,
+      "ordinal": 17,
+      "symbol": "شصفها",
+      "insCode": "18346219759153870",
+      "baseVol": 810223.0,
+      "rows": 2833,
+      "latest_date": "20261209",
+      "events": 1,
+      "saved_at_utc": "2026-12-10T14:54:08.809918+00:00"
     },
     {
       "success": true,
