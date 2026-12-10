@@ -1,7 +1,11 @@
 {
-  "success": false,
-  "status": "not_found_or_basevol_mismatch",
+  "success": true,
   "ordinal": 8,
   "symbol": "ثنام",
-  "checked_at_utc": "2026-12-09T12:01:05.820037+00:00"
+  "insCode": "831325835570803",
+  "baseVol": 3317997.0,
+  "rows": 3319,
+  "latest_date": "20261209",
+  "events": 12,
+  "saved_at_utc": "2026-12-10T14:53:31.042282+00:00"
 }
