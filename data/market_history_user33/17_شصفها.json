@@ -1,7 +1,11 @@
 {
-  "success": false,
-  "status": "not_found_or_basevol_mismatch",
+  "success": true,
   "ordinal": 17,
   "symbol": "شصفها",
-  "checked_at_utc": "2026-12-09T12:01:29.140280+00:00"
+  "insCode": "18346219759153870",
+  "baseVol": 810223.0,
+  "rows": 2833,
+  "latest_date": "20261209",
+  "events": 1,
+  "saved_at_utc": "2026-12-10T14:54:08.809918+00:00"
 }
